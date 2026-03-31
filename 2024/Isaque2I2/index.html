@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Glender</title>
+</head>
+<body>
+    <!-- o {action} serve para chamar o arquivo php caso o bottão seja pressionado já o {method} serve para escolher entre(GET, POST) o GET sendo um não tão seguro pois o valor presente na variavel
+     é exibido na URL ja o metodo{POST} Encapsula os valores das variavel que por sua vez não fica visivel para um possivel ataque um metodo mais seguro-->
+    <form action="server.php" method="POST">
+        Digite o primeiro numero:<input type="text" name="valor01"><br><br>
+        Digite o segundo numero:<input type="text" name="valor02"><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    
+</body>
+</html>

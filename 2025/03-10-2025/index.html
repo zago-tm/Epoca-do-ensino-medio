@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>switch case</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <form action="es.php" method="post"><!--Linka o html no php-->
+        <label for="n1">Digite o valor 1: </label><!--Escreve na tela-->
+        <input type="text" name="n1"><br><br><!--O input faz com que mande os arquivos para o php-->
+
+        <label for="n2">Digite o valor 2: </label><!--Comando de escrita-->
+        <input type="number" name="n2"><br><br><!--Envia para o PHP-->
+
+        <label for="opcao">selecione uma opção</label><!--Comando de escrita-->
+        <select name="opcao" id="opcao"><!--Cria as opções para enviar nesse caso sera 4 opições soma,subitração, multiplicação e divisao -->
+            <option value="+">Soma</option>
+            <option value="-">Subtração</option>
+            <option value="*">Multiplicação</option>
+            <option value="/">Divisão</option>
+        </select>
+<br><br>
+        <input type="submit" value="enviar"><!--Cria o botão para enviar todas a info para o PHP-->
+    </form>
+    
+</body>
+</html>
